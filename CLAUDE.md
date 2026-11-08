@@ -11,6 +11,9 @@ WaterPumpGame, ...) - kivétel a GPL-es `sid2tvc` (`SID2TVC_Converter/forras/`) 
    tartalmával (`gh release create ... <zip>`); a főoldali README táblázatában a letöltési link.
 
 ## Tartalom
+- **Cursor 1.0** (2026-11-08): `CURSOR.CAS`, `CURSOR.dsk`, `cursor_tvc_20mp.mp4`, `kepek/` (kiadási kép + 3 képernyőkép).
+  Forrás: a PRIVÁT Cursor repó (`~/Documents/TVC Projects/Cursor`; build: `bash resources/build_mac.sh --no-emu`).
+  Az eredeti játék deybacsié (https://deybacsi.itch.io/cursor, licenc nincs megadva) - ezért forrás nem kerül ide. Release `cursor-1.0`.
 - **SIDSoftEMU 1.1** (2026-11-04): `SIDTVC.CAS` (a felhasználó kérése: egységes név), `SID_TVC/` (LNINJA1 11 dal, LNINJA2
   12 dal), `SIDTVC.dsk` (egy lemez: LN1 + LN2 1-6, 9), `kepek/`, `MUKODES.md`. Forrás: a SIDSoftEMU repó `SD_KARTYA/` +
   `SIDTVC.dsk`. (1.0 = 2026-11-02, SIDSOFT.CAS + két lemez; a release-e megmarad.)
