@@ -11,6 +11,7 @@ WaterPumpGame, ...) - kivétel a GPL-es `sid2tvc` (`SID2TVC_Converter/forras/`) 
    tartalmával (`gh release create ... <zip>`); a főoldali README táblázatában a letöltési link.
 
 ## Tartalom
+- **Water Pump 1.1** (2026-12-24): intróval; `WATERPG.dsk` = `WaterPump_Teljes.dsk`, `SD_KARTYA/` = `WaterSDCARD/` (12 fájl; `build_mac.sh --no-emu`, aztán `teljes_csomag.sh`), `waterpump_bemutato.mp4` (a régi promó helyett), `kepek/mi_micsoda.png`. Release `waterpump-1.1` (ZIP videó nélkül + dsk + mp4 + magyarázó kép). A README-be: kb. 40% Claude AI (a felhasználó kérése).
 - **Water Pump 1.0** (2026-12-12): `WATERPG.dsk`, `SD_KARTYA/` (6 fájl), promó videó, `kepek/`. Forrás: a PRIVÁT WaterPumpGame repó (git tag `kesz-2026-12-12`; build: `bash resources/build_mac.sh --no-emu`; a `WATERPG.CAS` = `WaterPumpGame.cas`, a `PALYAK.BIN` = `PALYAK_lemez.BIN`). Release `waterpump-1.0` (ZIP + mp4). A játék vége ne szerepeljen sehol (a felhasználó kérése). Szerzők: a felhasználó és Claude, fele-fele.
 - **Cursor 1.0** (2026-11-08): `CURSOR.CAS`, `CURSOR.dsk`, `cursor_tvc_20mp.mp4`, `kepek/` (kiadási kép + 3 képernyőkép).
   Forrás: a PRIVÁT Cursor repó (`~/Documents/TVC Projects/Cursor`; build: `bash resources/build_mac.sh --no-emu`).
