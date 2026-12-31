@@ -1,0 +1,19 @@
+﻿TORUS DEMO - Videoton TV-Computer
+L@M3rZ, 2026. december 31.
+
+AMI KELL HOZZÁ
+- Videoton TV-Computer 64K
+- TVC 256K++ kártya (a próba 0.24-es firmware-rel ment)
+- FAT32-es pendrive a kártyában
+- hang: a zene a kártya SID-jén szól, a kártya hangkimenetét kösd be
+
+INDÍTÁS
+1. Másold a torus1.cas és a torus.bin fájlt a pendrive gyökerébe (mappa nélkül, átnevezés nélkül).
+2. Dugd a pendrive-ot a kártyába, és kapcsold be a gépet.
+3. Írd be:  LOAD"TORUS1"   majd RETURN. Ha nem indul el magától:  RUN
+
+JÓ TUDNI
+- A demó nagy része menet közben töltődik be. A pendrive-ot hagyd bent, amíg a töltés eléri a 100 %-ot.
+- Az első kör kb. 5 és fél perc. A végén magától újraindul, akkor már töltés nélkül.
+- Ami az elején hibának látszik, az a demó része.
+- Lila keret és megállás: a torus.bin hiányzik a pendrive-ról, vagy hibás a másolat.

@@ -10,6 +10,7 @@ futtatásához kell (.CAS, lemezkép, adatfájlok), és egy leírással a haszn�
 | [SID2TVC TRSE Unit](SID2TVC_TRSE_Unit/) | TRSE-unit: C64-es SID-zene háttérzenének saját programba, játékba | [SID2TVC TRSE Unit 1.0](https://github.com/LaM3rzLG/TVC-Programok/releases/tag/sid2tvc-trse-unit-1.0) |
 | [Cursor](Cursor/) | Játék: a villogó kurzor ugrál, pörög és gurul végig a feliratokból épült pályán (deybacsi játéka TVC-n) | [Cursor 1.0](https://github.com/LaM3rzLG/TVC-Programok/releases/tag/cursor-1.0) |
 | [Water Pump](WaterPump/) | Játék: víznyerő pumpák egy idegen bolygón, meteorok és egy terjedő idegen vírus; intróval, 1–2 játékos | [Water Pump 1.1](https://github.com/LaM3rzLG/TVC-Programok/releases/tag/waterpump-1.1) |
+| [Torus Demo](TorusDemo/) | 3D techdemó zenével a TVC 256K++ kártyára | [Torus Demo 1.0](https://github.com/LaM3rzLG/TVC-Programok/releases/tag/torusdemo-1.0) |
 
 **Letöltés:** a táblázat „Letöltés” oszlopában egy ZIP-ben megvan minden, ami a programhoz kell. A fájlokat a
 program mappájából egyesével is le lehet tölteni.
